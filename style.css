@@ -1,0 +1,417 @@
+/* ==========================================
+   ESTILOS DE LA PANTALLA DE CARGA (PRELOADER)
+   ========================================== */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #000000; /* Fondo negro elegante */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Z-index altísimo para que cubra toda la página */
+    transition: a 0.6s ease, visibility 0.6s ease; /* Desvanecimiento suave */
+}
+
+#preloader img {
+    width: 150px; /* Puedes cambiar este valor para hacer tu logo más grande o pequeño */
+    height: auto;
+    /* Efecto opcional: un sutil resplandor o latido al cargar */
+    animation: fadeLogo 1s ease-in-out infinite alternate;
+}
+
+/* Clase que usará JavaScript para ocultar la pantalla */
+.fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Pequeña animación para que el logo no se vea estático */
+@keyframes fadeLogo {
+    0% { opacity: 0.7; transform: scale(0.95); }
+    100% { opacity: 1; transform: scale(1); }
+}
+/* Reseteo general y tipografía clásica de lujo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cambria', 'Georgia', 'Segoe UI', serif;
+}
+
+/* Contenedor principal con la imagen de estudio profesional */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh; 
+    background-image: url('IMAGEN_FONDO.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Filtro de iluminación para garantizar la legibilidad de la interfaz */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Crea un sombreado suave arriba y abajo para destacar textos y el menú */
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35) 100%, rgba(0, 0, 0, 0.05) 50%, rgba(0, 0, 0, 0.3) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- BARRA SUPERIOR (LOGO E INFORMACIÓN) --- */
+.top-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Dimensiones controladas para tu logo */
+.logo-img {
+    height: 55px; 
+    width: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.2)); /* Le da relieve al logo */
+}
+
+.top-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #ffffff;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.top-links a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.top-links a:hover {
+    color: #d4af37; /* Elegante destello dorado al pasar el cursor */
+}
+
+.separator {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* --- NAV PRINCIPAL (PÍLDORA FLOTANTE BLANCA) --- */
+.main-nav {
+    margin-top: 10px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 50px;
+    padding: 6px 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.main-nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #222222;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 12px 24px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    background-color: #f5f5f5;
+    color: #ff7300;
+}
+
+/* Categoría Activa: Fondo negro absoluto y letras blancas */
+.main-nav a.active {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+/* --- TEXTO DE BIENVENIDA / ESLOGAN --- */
+.hero-slogan {
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-slogan h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+}
+
+.hero-slogan p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: #f0f0f0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+/* ==========================================
+   ESTILOS CARRUSEL (Inspiración Editorial)
+   ========================================== */
+
+.slider-section {
+    position: relative;
+    width: 100%;
+    background-color: #ffffff; /* Fondo blanco limpio para contrastar la portada */
+    padding: 100px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.slider-container {
+    width: 100%;
+    max-width: 1300px; /* Ancho máximo para pantallas grandes */
+    position: relative;
+    display: flex;
+    min-height: 550px;
+}
+
+/* Estado general de las diapositivas (ocultas por defecto) */
+.slide {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    /* Transición suave de desvanecimiento y ligero deslizamiento */
+    transition: all 0.6s ease-in-out;
+    transform: translateX(30px); 
+}
+
+/* Clase activa cuando la diapositiva se muestra */
+.slide.active {
+    position: relative;
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+/* Lado del Texto (Izquierda) */
+.slide-text {
+    flex: 1;
+    padding-right: 60px;
+    color: #111111;
+}
+
+.slide-text h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.slide-text p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #444444;
+    margin-bottom: 45px;
+    max-width: 95%;
+}
+
+/* Botón LEER MÁS  */
+.btn-readmore {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 700;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    transition: opacity 0.3s ease;
+}
+
+.btn-readmore:hover {
+    opacity: 0.6;
+}
+
+.circle-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: transform 0.3s ease;
+}
+
+/* La flecha se mueve un poco al pasar el ratón */
+.btn-readmore:hover .circle-arrow {
+    transform: translateX(6px);
+}
+
+/* Lado de la Imagen (Derecha) */
+.slide-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.slide-image img {
+    width: 100%;
+    max-width: 600px; /* Tamaño de la imagen */
+    height: auto;
+    object-fit: cover;
+    /* Un sombreado suave para que parezca una foto de estudio */
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15); 
+}
+
+/* Flechas de Navegación Laterales */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #000000;
+    z-index: 10;
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.slider-btn:hover {
+    transform: translateY(-50%) scale(1.3);
+}
+
+.prev-btn { left: 30px; }
+.next-btn { right: 30px; }
+/* ==========================================
+   ESTILOS DE VIDEOS INTERACTIVOS
+   ========================================== */
+.video-showcase {
+    background-color: #000000; /* Fondo totalmente negro */
+    padding: 80px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.video-section-title {
+    /* Color naranja y fuente igual a la de los perfumes */
+    color: #FF7A00; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.video-grid {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: center;
+}
+
+.video-card {
+    position: relative;
+    width: 50%;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #111; /* Color de fondo por si el video tarda en cargar */
+    /* Transición suave para el movimiento */
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* El texto que va encima del video */
+.video-title {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-style: italic; /* Estilo inclinado similar al 911/718 de Porsche */
+    z-index: 10;
+    text-shadow: 0px 4px 15px rgba(0,0,0,0.8); /* Sombra para que se lea sobre cualquier video */
+    margin: 0;
+}
+
+.video-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 0.7; /* Ligeramente oscuro cuando no está seleccionado */
+    transition: opacity 0.5s ease;
+}
+
+/* 
+   EFECTO DE SELECCIÓN (HOVER / ACTIVO)
+   Esto hace que la tarjeta se acerque y el video se aclare
+*/
+.video-card.active-card,
+.video-card:hover {
+    transform: scale(1.03) translateY(-10px); /* Se mueve hacia arriba y crece un poco */
+    box-shadow: 0 20px 40px rgba(255, 122, 0, 0.15); /* Reflejo sutil naranja */
+}
+
+.video-card {
+    position: relative;
+    flex: 1; /* <-- ESTE ES EL CAMBIO CLAVE: Reparte el ancho de los 3 videos equitativamente */
+    /* width: 50%; <-- (eliminamos esto) */
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #111; 
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}

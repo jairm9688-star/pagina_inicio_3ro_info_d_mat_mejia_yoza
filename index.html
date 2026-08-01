@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELIX - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==========================================
+         PANTALLA DE CARGA (PRELOADER)
+         ========================================== -->
+    <div id="preloader">
+        <img src="mejia inteligente.png" alt="Logo de la marca">
+    </div>
+    <section class="hero-section">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <!-- Barra superior -->
+            <header class="top-header">
+                <div class="logo-container">
+                    <img src="mejia inteligente.png" alt="ELIX Perfumes" class="logo-img">
+                </div>
+                <div class="top-links">
+                    <a href="#">CONTÁCTANOS</a>
+                    <span class="separator">|</span>
+                    <a href="#">NUESTRAS TIENDAS</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="language-dropdown">🌐 IDIOMA ▼</a>
+                </div>
+            </header>
+
+            <!-- Menú Principal con las rutas corregidas -->
+            <nav class="main-nav">
+                <ul>
+                    <!-- ✅ Corrección: En el index.html solo pones index.html -->
+                    <li><a href="index.html" class="active">INICIO</a></li>
+                    
+                    <!-- ✅ Para ir a tu segunda página (MENÚ / PROMOCIONES) -->
+                    <li><a href="">MENÚ</a></li>
+                    
+                    <li><a href="#">SERVICIO</a></li>
+                    <li><a href="#">LOGROS</a></li>
+                    <li><a href="#">PERSONAL</a></li>
+                </ul>
+            </nav>
+
+            <div class="hero-slogan">
+                <h1>DESCUBRE TU AROMA DE IDENTIDAD</h1>
+                <p>Explora las fragancias más exclusivas del mundo</p>
+            </div>
+        </div>
+    </section>
+<!-- ==========================================
+         NUEVA SECCIÓN: CARRUSEL ESTILO FERRARI
+         ========================================== -->
+    <section class="slider-section">
+        <!-- Flecha Izquierda -->
+        <button class="slider-btn prev-btn">❮</button>
+
+        <div class="slider-container">
+            
+            <!-- SLIDE 1: Victoria's Secret (Femenino) -->
+            <div class="slide active">
+                <div class="slide-text">
+                    <h2>VICTORIA'S SECRET<br>BOMBSHELL</h2>
+                    <p>Una fragancia audaz y segura que combina vibrantes notas florales y exóticas frutas para la mujer moderna. Siente la deslumbrante frescura de la peonía y el seductor toque dulce de la maracuyá en cada gota. Diseñada para dejar una estela inolvidable vayas donde vayas.</p>
+                    <a href="#" class="btn-readmore">LEER MÁS <span class="circle-arrow">❯</span></a>
+                </div>
+                <div class="slide-image">
+                    <!-- Reemplaza 'victoria.jpg' por la imagen de tu perfume -->
+                    <img src="PERFUME DE MUJER.jpg" alt="Victoria Secret Bombshell">
+                </div>
+            </div>
+
+            <!-- SLIDE 2: Hugo Boss (Masculino) -->
+            <div class="slide">
+                <div class="slide-text">
+                    <h2>HUGO BOSS<br>BOTTLED</h2>
+                    <p>La esencia del éxito capturada en un frasco. Una composición clásica y elegante que equilibra notas frescas y crujientes de manzana con un fondo cálido, especiado y amaderado. Creado exclusivamente para el hombre ambicioso, contemporáneo y con una sofisticación natural.</p>
+                    <a href="#" class="btn-readmore">LEER MÁS <span class="circle-arrow">❯</span></a>
+                </div>
+                <div class="slide-image">
+                    <!-- Reemplaza 'hugo.jpg' por la imagen de tu perfume -->
+                    <img src="PERFUME DE HOMBRE.jpg" alt="Hugo Boss Bottled">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Flecha Derecha -->
+        <button class="slider-btn next-btn">❯</button>
+    </section>
+<!-- ==========================================
+         NUEVA SECCIÓN: VIDEOS INTERACTIVOS
+         ========================================== -->
+    <section class="video-showcase">
+        <h2 class="video-section-title">Su viaje olfativo comienza ahora.</h2>
+        
+        <div class="video-grid">
+            <!-- Tarjeta de Video 1 (Izquierda) -->
+            <div class="video-card">
+                <h3 class="video-title">ELIX HOMME</h3>
+                <video src="HOMBRE VIDEO.mp4" muted loop playsinline></video>
+            </div>
+
+            <!-- Tarjeta de Video 2 (Centro - NUEVO) -->
+            <div class="video-card">
+                <h3 class="video-title">ELIX UNISEX</h3>
+                <!-- Reemplaza 'UNISEX VIDEO.mp4' por tu archivo real -->
+                <video src="UNISEX VIDEO.mp4" muted loop playsinline></video>
+            </div>
+
+            <!-- Tarjeta de Video 3 (Derecha) -->
+            <div class="video-card">
+                <h3 class="video-title">ELIX FEMME</h3>
+                <video src="PERFUME MUJER.mp4" muted loop playsinline></video>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
